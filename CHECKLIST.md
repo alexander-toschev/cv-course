@@ -99,7 +99,7 @@
 - [x] Презентации RU/EN, по 32 слайда; Google Slides и PPTX / 32 slides per language, Google Slides and PPTX.
 - [x] Видео RU 30:22, EN 30:01, ElevenLabs с настройками PR; без искусственных пауз / PR voice settings, no artificial pauses.
 - [x] Оба видео полностью декодированы без ошибок, 32 главы / both videos fully decoded without errors, 32 chapters.
-- [x] Реальный Oxford-IIIT Pet; четыре подробных задания практики с проверками / real Oxford-IIIT Pet, four detailed practice exercises with checks.
+- [x] Реальный Oxford-IIIT Pet; пять заданий, исполняемые примеры GrabCut и SAM ViT-B / real Oxford-IIIT Pet, five tasks and executable GrabCut/SAM ViT-B examples.
 - [x] Отдельное ДЗ SEG-12, 100 баллов, независимые блоки проверок и частичный балл / separate SEG-12 homework, independent checks and partial credit.
 - [x] Преподавательский ноутбук выполнен, все непустые строки кода прокомментированы RU/EN; закрытый Drive / executed private instructor solutions with RU/EN comments on every nonempty code line.
 - [x] Дополнительный выполненный эксперимент Tiny U-Net: отрицательный результат сохранён и объяснён / additional executed Tiny U-Net experiment with documented failure.

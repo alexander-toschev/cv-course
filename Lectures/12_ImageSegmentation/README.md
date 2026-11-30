@@ -4,7 +4,7 @@
 
 ## Материалы / Materials
 
-- [Практика RU/EN — четыре задания по 5–10 минут / Four practice exercises](Practice_RU_EN.ipynb) · [Colab](https://colab.research.google.com/github/alexander-toschev/cv-course/blob/main/Lectures/12_ImageSegmentation/Practice_RU_EN.ipynb).
+- [Практика RU/EN — пять задания по 5–10 минут / Four practice exercises](Practice_RU_EN.ipynb) · [Colab](https://colab.research.google.com/github/alexander-toschev/cv-course/blob/main/Lectures/12_ImageSegmentation/Practice_RU_EN.ipynb).
 - [Отдельное ДЗ №12 / Separate homework 12 — SEG-12](Homework_RU_EN.ipynb) · [Colab](https://colab.research.google.com/github/alexander-toschev/cv-course/blob/main/Lectures/12_ImageSegmentation/Homework_RU_EN.ipynb).
 - [Дополнительная демонстрация Tiny U-Net / Optional worked Tiny U-Net demo](Demo_TinyUNet_RU_EN.ipynb). Это пример, а не пятое задание практики. / A worked example, not a fifth practice exercise.
 - [Презентации, озвучка, видео RU/EN / Slides, narration and videos](https://drive.google.com/drive/folders/17BAJaRtJK-q8h6qtFgnQG6FWEHELg2BT).
@@ -32,7 +32,7 @@ Tiny U-Net: 3 721 параметр, 64×64, 40 фото, 30 эпох, Adam 0.003
 
 ## Сдача / Submission
 
-SEG-12: четыре функции × 25 баллов = 100. Заполните имя, фамилию и группу, выполните весь ноутбук сверху вниз и сдайте `.ipynb` с выводами. Последняя ячейка печатает JSON для home-work-checker. / Four functions × 25 points = 100. Fill in identity and group, run the whole notebook in order, and submit the `.ipynb` with outputs. The final cell prints JSON for home-work-checker.
+SEG-12: пять функции × 25 баллов = 100. Заполните имя, фамилию и группу, выполните весь ноутбук сверху вниз и сдайте `.ipynb` с выводами. Последняя ячейка печатает JSON для home-work-checker. / Four functions × 25 points = 100. Fill in identity and group, run the whole notebook in order, and submit the `.ipynb` with outputs. The final cell prints JSON for home-work-checker.
 
 [Матрица сроков / Group deadline matrix](https://docs.google.com/spreadsheets/d/15N5GGHujXPAzRNuyOfmooT7A7sKhXgrMfWHkUkvYYiM/edit): «Сроки ДЗ», M; дату вводит преподаватель. Дата означает 23:59 МСК, без дополнительного запаса. Линейный штраф за просрочку достигает 100% через 14 дней. Затем отсутствие отметки практики №12 («Практика», N) уменьшает результат ещё на 10% ровно один раз. Штрафы применяет внешний проверяющий по подтверждённому времени сдачи. / Deadline: column M, entered by the instructor, 23:59 Moscow, no additional grace. Lateness reduces the score linearly to zero over 14 days. Missing practice-12 attendance (column N) then multiplies the result by 0.9 exactly once. The external grader applies penalties using verified submission time.
 
@@ -43,3 +43,17 @@ SEG-12: четыре функции × 25 баллов = 100. Заполните
 - [OpenCV GrabCut](https://docs.opencv.org/4.13.0/d3/d47/group__imgproc__segmentation.html)
 - [U-Net paper](https://arxiv.org/abs/1505.04597)
 - [SAM 2](https://github.com/facebookresearch/sam2) — обзор возможностей, не запущенный benchmark / overview only, not an executed benchmark.
+
+## Обновление 30.11.2026 / Revision
+
+Практика включает исполняемые примеры **OpenCV GrabCut и оригинального SAM ViT-B**, визуальное сравнение на одной фотографии Oxford-IIIT Pet и пять мини-заданий. SAM запускается локально в Colab, без API-ключа: веса около 375 MB, GPU рекомендован, CPU поддерживается. Предсказанная SAM оценка IoU не подменяет IoU относительно trimap. Рамки и выбор масок не используют ground truth. Разбиение и отдельное ДЗ SEG-12 сохранены.
+
+The practice includes executable **OpenCV GrabCut and original SAM ViT-B** examples, visual comparisons on the same real Oxford-IIIT Pet photograph, and five short exercises. SAM runs in Colab without an API key; weights are about 375 MB. GPU is recommended; CPU is supported. Predicted IoU is not measured annotation IoU. Prompts and mask selection never use ground truth. The split and separate SEG-12 homework remain unchanged.
+
+1. Trimap → target/valid.
+2. IoU / Dice.
+3. GrabCut: fixed box and foreground states.
+4. SAM: mask selection and prompt sensitivity.
+5. Select on dev; freeze before test.
+
+Преподавательские решения — только в закрытой папке Drive. / Instructor solutions remain in private Drive only.
