@@ -1,0 +1,44 @@
+{
+  "confirmed_on": "2026-12-01",
+  "course": "Избранные главы CV",
+  "last_required_lecture": 13,
+  "last_required_topic": "Трекинг объектов / Object tracking",
+  "last_required_assignment": "TRK-13",
+  "included_lectures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13
+  ],
+  "included_assignments": [
+    "NP-00",
+    "IF-02",
+    "Task1_ImageProcessing",
+    "FD-04",
+    "Feature_Matching_Autograder",
+    "NN-06",
+    "CNN-07",
+    "ORTH-08",
+    "MET-09",
+    "ERR-10",
+    "SEG-12",
+    "TRK-13"
+  ],
+  "excluded_assignments": [
+    "Task5_Invariant",
+    "ST3D-14"
+  ],
+  "exclude_all_lectures_after": 13,
+  "excluded_assignment_policy": "No contribution to numerator or denominator of means or final grades; no zero or penalty for missing submission, lateness or practice. Preserve historical data.",
+  "missing_required_homework": "Zero only after the group deadline; future and blank deadlines excluded.",
+  "normalization": "min(100,max(0,score_after_penalties/max_score*100))",
+  "unknown_assignment": "Do not include automatically; confirm membership of required course scope."
+}
