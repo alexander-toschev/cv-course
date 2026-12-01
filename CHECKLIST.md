@@ -112,3 +112,9 @@
 - [x] [Полный чеклист №13 / Full checklist 13](Lectures/13_ObjectTracking/CHECKLIST.md).
 - [x] [Полный чеклист №14 / Full checklist 14](Lectures/14_StereoReconstruction/CHECKLIST.md).
 - [x] Сокращённый план 10 → 12 → 13 → 14 полностью подготовлен / Shortened sequence fully prepared.
+
+## Изменение программы / Scope update — 2026-12-01
+
+- Последняя обязательная лекция и ДЗ: 13 / TRK-13.
+- ST3D-14 и последующие ДЗ не учитываются в числителе, знаменателе среднего и итоговых оценках; несдача не штрафуется. / Later assignments are excluded from all grade aggregates and missing-work penalties.
+- Машиночитаемое правило: grading_scope.json. Материалы сохранены. / Materials retained.

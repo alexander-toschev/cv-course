@@ -1,3 +1,5 @@
+> С 01.12.2026 лекция и ДЗ ST3D-14 исключены из обязательной программы и расчёта оценок. Материалы сохранены для самостоятельного изучения. / Excluded from the required course and all grade calculations; retained for optional study.
+
 # 14 · Стереозрение и 3D / Stereo vision and 3D
 
 ## Материалы / Materials

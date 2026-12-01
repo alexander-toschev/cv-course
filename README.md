@@ -2,6 +2,8 @@
 
 КФУ ИТИС, осень 2026 / KFU ITIS, Autumn 2026.
 
+**Актуально с 01.12.2026:** последняя обязательная лекция — **13 «Трекинг объектов»**, последнее ДЗ — **TRK-13**. ДЗ последующих лекций (включая ST3D-14) не входят в среднее и итоговую оценку; за их несдачу нет нуля или штрафа. Обязательный набор: ДЗ1–10, 12, 13. / **Effective 2026-12-01:** lecture 13 Object Tracking and TRK-13 are the final required lecture and homework. Later assignments, including ST3D-14, are excluded from grade averages, their denominators, final grades, and missing-work penalties. Required assignments: 1–10, 12, 13. See [grading_scope.json](grading_scope.json).
+
 Каждая актуальная лекция имеет одну папку: практика и ДЗ на русском и английском. Презентации и видеолекции на обоих языках находятся в Google Drive. / Each current lecture has one folder with bilingual practice and homework. RU/EN presentations and video lectures are stored in Google Drive.
 
 | Лекция / Lecture | Материалы / Materials | Презентации и видео / Slides and video |
@@ -18,7 +20,7 @@
 | 10 · Анализ ошибок / Error analysis | [Практика и ДЗ / Practice and homework](Lectures/10_ErrorAnalysis/) | [Slides / scripts / videos RU/EN](https://drive.google.com/drive/folders/1104cKQeEH3Y9f8f75oDU7pKP28fIS7Xh) |
 | 12 · Сегментация изображений / Image segmentation | [Практика и ДЗ / Practice and homework](Lectures/12_ImageSegmentation/) | [Slides / scripts / videos RU/EN](https://drive.google.com/drive/folders/17BAJaRtJK-q8h6qtFgnQG6FWEHELg2BT) |
 | 13 · Трекинг объектов / Object tracking | [Практика и ДЗ / Practice and homework](Lectures/13_ObjectTracking/) | [Google Drive RU/EN](https://drive.google.com/drive/folders/1_ApZZSujyMgDlJibh3f8R-i5J3Qv_-q0) |
-| 14 · Стереозрение и 3D / Stereo vision and 3D | [Практика и ДЗ / Practice and homework](Lectures/14_StereoReconstruction/) | [Google Drive RU/EN](https://drive.google.com/drive/folders/14-Jn22aopc8-xKLTRez8u9R-5kp1pywI) |
+| Необязательно / Optional · 14 · Стереозрение и 3D / Stereo vision and 3D | [Практика и ДЗ / Practice and homework](Lectures/14_StereoReconstruction/) | [Google Drive RU/EN](https://drive.google.com/drive/folders/14-Jn22aopc8-xKLTRez8u9R-5kp1pywI) |
 
 [Чеклист комплекта / Release checklist](CHECKLIST.md).
 
