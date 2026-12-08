@@ -57,3 +57,7 @@ The practice includes executable **OpenCV GrabCut and original SAM ViT-B** examp
 5. Select on dev; freeze before test.
 
 Преподавательские решения — только в закрытой папке Drive. / Instructor solutions remain in private Drive only.
+
+### Дополнительное задание / Optional bonus
+
+[BNS-01: RU/EN notebook](Bonus_Boundaries_RU_EN.ipynb) — до 8 дополнительных баллов к итоговой оценке / up to 8 extra course points. [Правила / Policy](../../bonus_policy.json).

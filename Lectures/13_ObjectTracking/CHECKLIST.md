@@ -11,3 +11,5 @@
 - [x] Решения практики и ДЗ выполнены; 248 непустых строк кода с RU/EN-комментариями; только закрытая преподавательская папка / Executed private solutions, every code line commented.
 - [x] Все финальные слайды визуально проверены после импорта Google Slides / All final native slides visually inspected.
 - [x] Матрица сроков: N; практика: O; дату вводит преподаватель / Instructor enters deadlines.
+
+- [x] BNS-02: optional RU/EN continuity audit on real MOT15 data, 8-point rubric, public checks and submission link; excluded from the required-homework average.

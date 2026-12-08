@@ -28,3 +28,14 @@
 [Archive](Archive/) содержит предыдущую структуру, старые темы, наборы данных и вспомогательные файлы. Это сохранённые исходники для дальнейшей переработки, а не дополнительные актуальные ДЗ. / Archive preserves legacy topics, data and support files for future revision; these are not additional current assignments.
 
 Старые внешние ссылки на main/Tasks, main/ImageProcessing и main/numpy следует заменить ссылками из таблицы выше. История Git сохранена. / Replace old external main/Tasks, main/ImageProcessing and main/numpy links with the entries above. Git history is preserved.
+
+## Дополнительные задания / Optional bonus tasks
+
+Каждое задание — до 8 баллов, вместе до 16. Итог = min(100, среднее обязательных ДЗ + принятые бонусы). Бонусы отдельно, знаменатель среднего не меняется. Несдача не штрафуется; срок пока не назначен.
+
+Each task adds up to 8 points, 16 total: final = min(100, required-homework average + accepted bonuses). Bonuses stay separate and do not change the average denominator. Missing bonuses incur no penalty; no separate deadline has been assigned.
+
+- **BNS-01 / 8**: [RU/EN notebook](Lectures/12_ImageSegmentation/Bonus_Boundaries_RU_EN.ipynb) · [Colab](https://colab.research.google.com/github/alexander-toschev/cv-course/blob/main/Lectures/12_ImageSegmentation/Bonus_Boundaries_RU_EN.ipynb) · [Сдача / Submit](https://drive.google.com/drive/folders/168nUEX4bL9V5LAjD-aA3C5nbbuKF8_M9)
+- **BNS-02 / 8**: [RU/EN notebook](Lectures/13_ObjectTracking/Bonus_Continuity_RU_EN.ipynb) · [Colab](https://colab.research.google.com/github/alexander-toschev/cv-course/blob/main/Lectures/13_ObjectTracking/Bonus_Continuity_RU_EN.ipynb) · [Сдача / Submit](https://drive.google.com/drive/folders/1V5BKlmGiJiQ11--mmRqgkA8kzFJn-X8x)
+
+Рубрика / Rubric: код / code 4, эксперимент / experiment 2, объяснение / explanation 2. Автотесты проверяют код; остальное оценивает преподаватель. / Tests check code; the instructor reviews the experiment and explanation. Сохраняется лучшая принятая попытка. / Only the best accepted attempt counts. [Policy](bonus_policy.json).

@@ -30,3 +30,7 @@ CPU: NumPy, SciPy, OpenCV, matplotlib; стандартная среда Colab. 
 Видео / Videos: [RU · 30:19](https://drive.google.com/file/d/1TxPKDu1eXhMo1DMStLtwvGGNJi6baeDy/view?usp=drivesdk) · [EN · 29:57](https://drive.google.com/file/d/1Um6pFwxZnQbFbA7YjbUI-j_9CRJl5YhT/view?usp=drivesdk).
 
 Презентации / Slides: [RU](https://docs.google.com/presentation/d/1f6AUtMGND0f1HeT2Hd7ZvrE0Ct9p-HebEnDMQMN9JMY/edit?usp=drivesdk) · [EN](https://docs.google.com/presentation/d/15JYVLxpFrYOyc0On4vP7fotDq82RRyVdrRnEulv7PAU/edit?usp=drivesdk).
+
+### Дополнительное задание / Optional bonus
+
+[BNS-02: RU/EN notebook](Bonus_Continuity_RU_EN.ipynb) — до 8 дополнительных баллов к итоговой оценке / up to 8 extra course points. [Правила / Policy](../../bonus_policy.json).
